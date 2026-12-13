@@ -66,6 +66,6 @@ The public mark `assets/opa_public_mark.svg` and Retro control SVGs are original
 
 Versions are pinned in `requirements.txt`. Review their upstream licenses before binary redistribution. In particular, Riverbank states that PyQt6 is dual-licensed under GPLv3 and a commercial license; PyQt6 is not LGPL. The project owner must choose a compatible application license or obtain a commercial PyQt6 license before publication.
 
-## Unresolved legal decision
+## Project license decision
 
-No verified project-level copyright/license grant existed in the supplied workspace. Consequently no `LICENSE` file was created. Selecting a license and confirming code ownership is a release blocker, not a technical default.
+On 2026-12-13, the project owner authorized GPL-3.0-only for the original OPA code and project-owned assets and approved the GPLv3 route for PyQt6. See LICENSE for the complete terms. Third-party data and dependencies retain their respective terms. This records owner authorization, not an independent audit of every third-party asset or dependency.

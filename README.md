@@ -49,6 +49,12 @@ Live configuration is stored under Qt's per-user application configuration direc
 
 The optional `ADMIN ACCESS` system accepts only an externally provisioned, device-bound, signed and encrypted data package. The repository includes a fictional content example, but no signing key, device enrollment, password, or usable package. See [Admin extensions](docs/ADMIN_EXTENSIONS.md) and the [threat model](docs/THREAT_MODEL.md).
 
-## Publication status
+## License
 
-Do not publish this repository until the code owner selects and approves a project license. No license has been invented or added. PyQt6 also requires a deliberate GPLv3 or commercial-license decision; see [data and dependency provenance](DATA_PROVENANCE.md) and [publication checklist](docs/PUBLICATION_CHECKLIST.md).
+OPA's original code and project-owned assets are licensed under the GNU General Public License, version 3 only (`GPL-3.0-only`); see [LICENSE](LICENSE). Third-party dependencies and scientific data retain their own terms and attribution; see [data and dependency provenance](DATA_PROVENANCE.md). The project uses the GPLv3 licensing route for PyQt6. See the [publication checklist](docs/PUBLICATION_CHECKLIST.md) for release verification.
+
+## Contributing
+
+See [the contribution guide](CONTRIBUTING.md) for bug reports, development checks,
+and scientific-change requirements. Use synthetic examples when reporting bugs.
+The project is early-stage; feedback and reproducible comparisons are welcome.

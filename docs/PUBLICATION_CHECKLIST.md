@@ -14,10 +14,10 @@
 
 - [ ] Code ownership is confirmed for every source file.
 - [ ] Authorship and redistribution rights are confirmed for the selected OPA emblem and mission-banner raster artwork.
-- [ ] A project license is selected and approved; do not infer one.
-- [ ] The PyQt6 GPLv3/commercial licensing route is approved.
+- [x] GPL-3.0-only approved by the project owner on 2026-12-13; see LICENSE.
+- [x] The PyQt6 GPLv3 licensing route is approved.
 - [ ] NAIF acknowledgement/rules and USNO/IERS attribution are retained.
-- [ ] Repository visibility remains private until all gates pass.
+- [ ] All remaining release gates are reviewed before publishing a release (the repository is already public).
 - [ ] GitHub Security Advisories are configured before publishing.
 - [ ] Signing private keys, enrollment files, packages, passwords, and quarantine paths are outside Git and backed up securely.
 
