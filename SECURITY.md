@@ -2,11 +2,14 @@
 
 ## Supported release
 
-Security fixes are prepared for the current `2.42.x` public release line.
+Security fixes are prepared for the latest published release. Check the
+[release page](https://github.com/OPAnalyzer/OPA/releases) for the current version.
 
 ## Reporting
 
-Before publication, configure a private GitHub Security Advisory channel. Do not place suspected private datasets, passwords, packages, enrollment files, keys, screenshots, or local paths in a public issue.
+Use [private vulnerability reporting](https://github.com/OPAnalyzer/OPA/security/advisories/new)
+to contact the maintainers. Do not place suspected private datasets, passwords,
+packages, enrollment files, keys, screenshots, or local paths in a public issue.
 
 ## Security properties
 
