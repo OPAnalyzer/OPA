@@ -4,7 +4,7 @@ Status: draft; not submitted.
 
 - GitHub username: cwmall
 - Repository: https://github.com/OPAnalyzer/OPA
-- Role: choose primary or core maintainer according to actual responsibilities.
+- Role: Primary maintainer (co-developer and verified organization/repository administrator).
 - Email: use the email associated with the applicant's ChatGPT account.
 
 ## Project description
@@ -23,7 +23,8 @@ Our intended users include students and researchers learning orbital analysis.
 ## Evidence to confirm before submission
 
 - GPL-3.0-only was approved on 2026-12-13; retain supporting ownership records for bundled artwork.
-- Confirm the applicant's GitHub-linked contributions and repository permissions.
+- The authenticated cwmall account has repository admin/maintain/push permissions;
+  its active OPAnalyzer organization membership is admin and was made public.
 - Link actual maintenance PRs and releases; do not invent review responsibilities.
 - Add actual user feedback or educational usage only when independently supported.
 - The repository snapshot has 22 commits, including 13 authored as Jamal Damirov.
@@ -31,10 +32,10 @@ Our intended users include students and researchers learning orbital analysis.
 
 ## Release preparation
 
-The current application source declares 2.54.0, not 2.43.5. Do not publish an
-older tag to describe the current tree. Prepare a release from a reviewed commit
-after licensing and current validation are complete. Follow AGENTS.md for any
-user-visible application release and derive the version from src/app_version.py.
+The prepared application version is 2.54.1. See src/app_version.py and CHANGELOG.md.
+The release documents licensing and contribution improvements without claiming
+changes to orbital algorithms. Release evidence is available on the repository's
+Releases and Actions pages.
 
 ## Community introduction draft
 

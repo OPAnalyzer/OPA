@@ -8,7 +8,9 @@
 - [x] A tracked-files-only fresh copy installs into a new virtual environment and launches.
 - [x] No file is 100 MB or larger.
 - [x] `git ls-files` inventory contains only intended public files.
-- [ ] GitHub secret scanning and dependency review are enabled.
+- [x] GitHub secret scanning and push protection enabled on 2026-12-13.
+- [x] Dependabot security updates enabled (verified on 2026-12-13).
+- [ ] A dedicated dependency-review workflow has not been added.
 
 ## Manual legal/security gate
 
@@ -18,7 +20,7 @@
 - [x] The PyQt6 GPLv3 licensing route is approved.
 - [ ] NAIF acknowledgement/rules and USNO/IERS attribution are retained.
 - [ ] All remaining release gates are reviewed before publishing a release (the repository is already public).
-- [ ] GitHub Security Advisories are configured before publishing.
+- [x] GitHub private vulnerability reporting enabled on 2026-12-13.
 - [ ] Signing private keys, enrollment files, packages, passwords, and quarantine paths are outside Git and backed up securely.
 
 ## History gate

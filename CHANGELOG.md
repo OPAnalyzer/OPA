@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.54.1
+
+- Publish the project under GPL-3.0-only with preserved third-party notices.
+- Add contributor guidance, reproducible bug-report and pull-request templates.
+- Document public maintainer identity and a reproducible synthetic demonstration.
+- No orbital-model or numerical-algorithm changes are included in this release.
+
 ## 2.54.0
 
 - Set the protected Sun-outage link preset to 10.7 GHz and 2.0 m, with an
